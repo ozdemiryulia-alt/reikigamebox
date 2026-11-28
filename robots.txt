@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ozdemiryulia-alt.github.io/reikigamebox/sitemap.xml
+Sitemap: https://reikigame.com/sitemap.xml
