@@ -1,4 +1,23 @@
 User-agent: *
 Allow: /
 
+# Поисковики и ИИ-ассистенты: сайт открыт целиком
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Yandex
+User-agent: YandexBot
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+Allow: /
+
 Sitemap: https://reikigame.com/sitemap.xml

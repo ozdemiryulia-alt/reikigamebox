@@ -58,18 +58,28 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://reikigame.com/play/#website",
-      "url": "https://reikigame.com/play/",
+      "@id": "https://reikigame.com/#website",
+      "url": "https://reikigame.com/",
       "name": "Прикосновение Рэйки",
       "inLanguage": "ru-RU"
     },
     {
       "@type": "Person",
-      "@id": "https://reikigame.com/play/#yulia",
+      "@id": "https://reikigame.com/#yulia",
       "name": "Юлия ОздеМир",
       "jobTitle": "Мастер-учитель Рэйки",
-      "url": "https://reikigame.com/play/#author",
-      "sameAs": ["https://t.me/yulia_ozdemir"]
+      "url": "https://www.yuliaozdemir.com/",
+      "sameAs": [
+        "https://www.yuliaozdemir.com/",
+        "https://www.instagram.com/yulia.ozdemir/",
+        "https://www.instagram.com/reikimaster.game/",
+        "https://t.me/yuliaozdemir",
+        "https://t.me/yulia_ozdemir"
+      ],
+      "alternateName": [
+        "Yulia Ozdemir",
+        "Юлия Оздемир"
+      ]
     },
     {
       "@type": "Service",
@@ -77,16 +87,48 @@
       "name": "Трансформационная игра «Прикосновение Рэйки»",
       "serviceType": "Трансформационная игра онлайн и офлайн",
       "description": "Игра помогает исследовать жизненную ситуацию, увидеть собственные реакции и возможные варианты действий.",
-      "provider": {"@id": "https://reikigame.com/play/#yulia"},
+      "provider": {
+        "@id": "https://reikigame.com/#yulia"
+      },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Форматы участия",
         "itemListElement": [
-          {"@type": "Offer", "name": "Полная игра в группе", "price": "10000", "priceCurrency": "RUB", "url": "https://reikigame.com/play/#formats"},
-          {"@type": "Offer", "name": "Полная индивидуальная игра", "price": "19000", "priceCurrency": "RUB", "url": "https://reikigame.com/play/#formats"},
-          {"@type": "Offer", "name": "Экспресс-игра в группе", "price": "6000", "priceCurrency": "RUB", "url": "https://reikigame.com/play/#formats"},
-          {"@type": "Offer", "name": "Экспресс-игра индивидуально", "price": "10000", "priceCurrency": "RUB", "url": "https://reikigame.com/play/#formats"},
-          {"@type": "Offer", "name": "VIP-формат", "price": "25000", "priceCurrency": "RUB", "url": "https://reikigame.com/play/#formats"}
+          {
+            "@type": "Offer",
+            "name": "Полная игра в группе",
+            "price": "10000",
+            "priceCurrency": "RUB",
+            "url": "https://reikigame.com/play/#formats"
+          },
+          {
+            "@type": "Offer",
+            "name": "Полная индивидуальная игра",
+            "price": "19000",
+            "priceCurrency": "RUB",
+            "url": "https://reikigame.com/play/#formats"
+          },
+          {
+            "@type": "Offer",
+            "name": "Экспресс-игра в группе",
+            "price": "6000",
+            "priceCurrency": "RUB",
+            "url": "https://reikigame.com/play/#formats"
+          },
+          {
+            "@type": "Offer",
+            "name": "Экспресс-игра индивидуально",
+            "price": "10000",
+            "priceCurrency": "RUB",
+            "url": "https://reikigame.com/play/#formats"
+          },
+          {
+            "@type": "Offer",
+            "name": "VIP-формат",
+            "price": "25000",
+            "priceCurrency": "RUB",
+            "url": "https://reikigame.com/play/#formats"
+          }
         ]
       }
     },
@@ -96,21 +138,67 @@
       "url": "https://reikigame.com/play/",
       "name": "Трансформационная игра «Прикосновение Рэйки» | Юлия ОздеМир",
       "description": "Трансформационная игра «Прикосновение Рэйки» онлайн и офлайн: групповые и индивидуальные форматы.",
-      "isPartOf": {"@id": "https://reikigame.com/play/#website"},
-      "about": {"@id": "https://reikigame.com/play/#service"},
-      "author": {"@id": "https://reikigame.com/play/#yulia"},
-      "primaryImageOfPage": {"@type": "ImageObject", "url": "https://reikigame.com/play/assets-final/og-reiki-game.jpg", "width": 1200, "height": 630},
+      "isPartOf": {
+        "@id": "https://reikigame.com/#website"
+      },
+      "about": {
+        "@id": "https://reikigame.com/play/#service"
+      },
+      "author": {
+        "@id": "https://reikigame.com/#yulia"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://reikigame.com/play/assets-final/og-reiki-game.jpg",
+        "width": 1200,
+        "height": 630
+      },
       "inLanguage": "ru-RU"
     },
     {
       "@type": "FAQPage",
       "@id": "https://reikigame.com/play/#faq",
       "mainEntity": [
-        {"@type": "Question", "name": "Нужно ли быть практиком Рэйки?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Игра подходит для первого знакомства и для людей с опытом практики."}},
-        {"@type": "Question", "name": "Нужно ли заранее правильно сформулировать запрос?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Достаточно назвать ситуацию, которая сейчас вас беспокоит. Я помогу уточнить запрос перед началом."}},
-        {"@type": "Question", "name": "Можно пройти игру онлайн?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Полная, экспресс и VIP-версии доступны онлайн и офлайн."}},
-        {"@type": "Question", "name": "Что выбрать, группу или индивидуальную игру?", "acceptedAnswer": {"@type": "Answer", "text": "В группе есть общее поле и реакции других участников. В индивидуальном формате всё внимание остаётся на вашем запросе. Если выбор неочевиден, напишите мне слово «ИГРА»."}},
-        {"@type": "Question", "name": "Игра решит мою проблему?", "acceptedAnswer": {"@type": "Answer", "text": "Игра помогает увидеть ситуацию, свои реакции и возможные действия. Конкретный результат гарантировать нельзя, а решение остаётся за вами."}}
+        {
+          "@type": "Question",
+          "name": "Нужно ли быть практиком Рэйки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Игра подходит для первого знакомства и для людей с опытом практики."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли заранее правильно сформулировать запрос?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Достаточно назвать ситуацию, которая сейчас вас беспокоит. Я помогу уточнить запрос перед началом."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно пройти игру онлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Полная, экспресс и VIP-версии доступны онлайн и офлайн."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что выбрать, группу или индивидуальную игру?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В группе есть общее поле и реакции других участников. В индивидуальном формате всё внимание остаётся на вашем запросе. Если выбор неочевиден, напишите мне слово «ИГРА»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Игра решит мою проблему?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Игра помогает увидеть ситуацию, свои реакции и возможные действия. Конкретный результат гарантировать нельзя, а решение остаётся за вами."
+          }
+        }
       ]
     }
   ]
