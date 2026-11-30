@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Презентация для Мастеров Рэйки: игра «Прикосновение Рэйки»</title>
+<meta name="description" content="Презентация трансформационной игры «Прикосновение Рэйки» для Мастеров Рэйки: что такое игропрактика, как устроена игра, две версии, цены и демо-версия.">
+<meta property="og:title" content="Прикосновение Рэйки: презентация для Мастеров">
+<meta property="og:description" content="Игропрактика как метод и игра на базе традиционной системы Рэйки. Демо-версия 1 час, 5 000 ₽.">
+<meta property="og:image" content="slides/01.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',Arial,sans-serif;background:#F5F6F8;color:#3B4049}
+.band{background:linear-gradient(120deg,#DDE1E6 0%,#F7F8FA 35%,#C7CCD3 60%,#EEF0F3 80%,#D3D7DD 100%);border-bottom:6px solid #F4B73A}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header .wrap{padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.eb{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9A6400}
+h1{font-size:clamp(24px,3.4vw,38px);font-weight:800;line-height:1.1;margin-top:6px}
+.back{color:#3B4049;font-weight:600;text-decoration:none;border-bottom:2px solid #F4B73A}
+.viewer{margin:28px auto 0;position:relative}
+.frame{position:relative;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 18px 50px rgba(59,64,73,.18);aspect-ratio:16/9;touch-action:pan-y}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .25s}
+.frame img.on{opacity:1}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:26px;color:#3B4049;cursor:pointer;z-index:2}
+.nav:disabled{opacity:.3;cursor:default}
+.prev{left:12px}.next{right:12px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;flex-wrap:wrap}
+.count{font-weight:600;font-size:16px}
+.tools{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;border:2px solid #3B4049;background:#fff;color:#3B4049;font:600 15px 'Inter',Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:#F4B73A;border-color:#F4B73A}
+.btn.dark{background:#3B4049;color:#fff}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:16px 0 6px;scrollbar-width:thin}
+.thumbs button{flex:none;width:120px;aspect-ratio:16/9;border:3px solid transparent;border-radius:6px;overflow:hidden;padding:0;cursor:pointer;background:#fff}
+.thumbs button.on{border-color:#F4B73A}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.cta{margin:40px auto 60px;background:#fff;border-radius:16px;border-top:6px solid #F4B73A;padding:32px;box-shadow:0 10px 30px rgba(59,64,73,.08)}
+.cta h2{font-size:clamp(22px,3vw,32px);font-weight:800;margin-bottom:10px}
+.cta p{font-size:18px;line-height:1.5;margin-bottom:20px}
+.price{font-size:clamp(28px,4vw,44px);font-weight:800;color:#9A6400;margin-bottom:8px}
+.frame:fullscreen{border-radius:0;background:#fff}
+.mnav{display:none}
+@media(max-width:640px){.frame .nav{display:none}.mnav{display:inline-flex}.thumbs button{width:90px}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<div><div class="eb">Для Мастеров Рэйки</div><h1>Прикосновение Рэйки: презентация</h1></div>
+<a class="back" href="../">← На сайт игры</a>
+</div></header>
+
+<main class="wrap">
+<section class="viewer" aria-label="Слайды презентации">
+<div class="frame" id="frame">
+<button class="nav prev" id="prev" aria-label="Предыдущий слайд">‹</button>
+<button class="nav next" id="next" aria-label="Следующий слайд">›</button>
+</div>
+<div class="bar">
+<div class="tools"><button class="btn mnav" id="mprev" type="button" aria-label="Назад">‹</button><div class="count" id="count" style="align-self:center">1 / 22</div><button class="btn mnav" id="mnext" type="button" aria-label="Вперёд">›</button></div>
+<div class="tools">
+<button class="btn" id="fs" type="button">На весь экран</button>
+<a class="btn" href="prikosnovenie-reiki-prezentaciya.pdf" download>Скачать PDF</a>
+</div>
+</div>
+<div class="thumbs" id="thumbs"></div>
+</section>
+
+<section class="cta">
+<h2>Попробуйте игру на своём запросе</h2>
+<div class="price">Демо-версия: <span style="white-space:nowrap">1 час</span>, <span style="white-space:nowrap">5 000 ₽</span></div>
+<p>Если после демо вы покупаете игру, эти 5 000 ₽ засчитываются в её стоимость.</p>
+<div class="tools">
+<a class="btn dark" href="https://wa.me/905368726735">Записаться в WhatsApp</a>
+<a class="btn gold" href="https://t.me/yulia_ozdemir">Записаться в Telegram</a>
+</div>
+</section>
+</main>
+
+<script>
+(function(){
+var N=22,i=0,frame=document.getElementById('frame'),thumbs=document.getElementById('thumbs');
+var imgs=[],tb=[];
+for(var k=1;k<=N;k++){
+  var src='slides/'+(k<10?'0':'')+k+'.jpg';
+  var im=document.createElement('img');im.alt='Слайд '+k;im.loading=k<=2?'eager':'lazy';im.src=src;
+  frame.appendChild(im);imgs.push(im);
+  var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Слайд '+k);
+  var t=document.createElement('img');t.src=src;t.loading='lazy';t.alt='';b.appendChild(t);
+  (function(n){b.onclick=function(){go(n)}})(k-1);
+  thumbs.appendChild(b);tb.push(b);
+}
+function go(n){
+  i=Math.max(0,Math.min(N-1,n));
+  imgs.forEach(function(e,j){e.classList.toggle('on',j===i)});
+  tb.forEach(function(e,j){e.classList.toggle('on',j===i)});
+  document.getElementById('count').textContent=(i+1)+' / '+N;
+  document.getElementById('prev').disabled=i===0;
+  document.getElementById('next').disabled=i===N-1;
+  if(imgs[i+1])imgs[i+1].loading='eager';
+  tb[i].scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'});
+}
+document.getElementById('prev').onclick=function(){go(i-1)};
+document.getElementById('next').onclick=function(){go(i+1)};
+document.getElementById('mprev').onclick=function(){go(i-1)};
+document.getElementById('mnext').onclick=function(){go(i+1)};
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+var x0=null;
+frame.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+frame.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null});
+document.getElementById('fs').onclick=function(){
+  if(document.fullscreenElement){document.exitFullscreen();return}
+  if(frame.requestFullscreen)frame.requestFullscreen();else if(frame.webkitRequestFullscreen)frame.webkitRequestFullscreen();
+};
+go(0);
+})();
+</script>
+</body>
+</html>
