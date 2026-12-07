@@ -7,22 +7,12 @@ html,body{overflow-x:clip}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 
-/* ---------- Сцена: поле игры по скроллу (scrolltide, drawn path) ---------- */
-.js .journey.field-stage{height:460svh;padding:0;position:relative}
-.js .field-stage .field-pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;align-items:center}
+/* ---------- Поле игры: фишка сама проходит 36 клеток ---------- */
 .field-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center}
-.field-svg{width:100%;max-width:620px;aspect-ratio:1;margin:auto;display:block;overflow:visible}
-.field-svg .ring{fill:none;stroke:var(--gold);stroke-width:1.1;stroke-linecap:round}
-.field-svg .spoke{stroke:var(--gold);stroke-width:.8;stroke-linecap:round}
-.field-svg .ghost{fill:none;stroke:rgba(242,236,226,.10);stroke-width:1;stroke-dasharray:2 6}
-.field-svg .trail{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
-.field-svg .num{font:400 15px Prata,Georgia,serif;fill:var(--paper);text-anchor:middle;dominant-baseline:central;opacity:.18;transition:none}
-.field-svg .num.lit{opacity:1;fill:var(--gold)}
-.field-svg .lvl-tint{transition:none}
-.field-svg .core-glow{opacity:0}
-.field-svg .kanji{font:400 34px "Noto Serif JP","Hiragino Mincho ProN",serif;fill:var(--gold);text-anchor:middle;dominant-baseline:central;opacity:0}
-.field-svg .rider-halo{fill:var(--gold);opacity:.22}
-.field-svg .rider-dot{fill:var(--paper)}
+.field-svg{width:100%;max-width:600px;aspect-ratio:1;margin:auto;display:block;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.field-svg .num{font:700 17px Manrope,system-ui,sans-serif;fill:#fff;text-anchor:middle;dominant-baseline:central}
+.field-svg .num.lit{fill:#ffe08a}
+.field-svg .kanji{font:400 38px "Noto Serif JP","Hiragino Mincho ProN",serif;fill:#3b2a07;text-anchor:middle;dominant-baseline:central;opacity:.35}
 .field-copy .readout{font:600 12px/1 Manrope,system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 26px;display:flex;gap:18px;flex-wrap:wrap}
 .field-copy .readout b{color:var(--gold);font-weight:600;font-variant-numeric:tabular-nums}
 .js .field-stage .levels span{transition:background .35s var(--stagger-ease),color .35s var(--stagger-ease),border-color .35s}
@@ -69,25 +59,14 @@ img-auto-parallax{display:block;width:100%;aspect-ratio:16/10;max-height:500px}
 .hero-visual:after,.photo-caption{pointer-events:none}
 
 @media(max-width:900px){
-  .field-grid{grid-template-columns:1fr;gap:18px}
-  .field-svg{max-width:min(48svh,88vw)}
-  .js .field-stage .field-pin{align-items:flex-start;padding-top:56px}
-  .field-copy h2{font-size:26px;margin-bottom:14px!important}
-  .field-copy .eyebrow{margin-bottom:8px}
-  .field-copy .readout{margin-bottom:12px}
-  .js .field-stage .levels{margin-bottom:16px}
-  .js .field-stage .steps{min-height:11em}
-  .js .field-stage .step{padding-left:40px}
-  .js .field-stage .step p{font-size:15px;line-height:1.5}
-  .js .field-stage .step h3{font-size:19px;margin-bottom:8px}
-  .step-bars{margin-top:12px}
+  .field-grid{grid-template-columns:1fr;gap:36px}
+  .field-svg{max-width:520px}
+  .js .field-stage .steps{min-height:13em}
+  .js .field-stage .step{padding-left:44px}
 }
 @media(max-width:540px){
-  .field-svg{max-width:min(34svh,80vw)}
-  .field-copy h2{font-size:23px}
-  .js .field-stage .step p{font-size:14.5px}
-  .js .field-stage .field-pin{padding-top:24px}
-  .field-copy .eyebrow{display:none}
+  .js .field-stage .steps{min-height:16em}
+  .js .field-stage .step p{font-size:15.5px}
 }
 @media(prefers-reduced-motion:reduce){
   .t-stagger-line,.t-acc-panel,.t-acc-panel-inner,.t-acc-chevron,.js .rv{transition:none!important}
