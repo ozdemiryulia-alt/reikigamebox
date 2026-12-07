@@ -243,6 +243,13 @@ ym(112303010,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webv
 .rg-nav .rg-short{display:none}
 @media(max-width:560px){.rg-nav .rg-full{display:none}.rg-nav .rg-short{display:inline}.rg-nav .rg-home{font-family:Manrope,system-ui,sans-serif;font-size:13px}.rg-nav .rg-in{justify-content:space-between;padding:0 14px}.rg-nav .rg-links{gap:14px}.rg-nav a{font-size:13px}}
 .topbar{top:126px}</style>
+<style>
+/* мягкое проявление блоков при прокрутке */
+.js .rv{opacity:0;transform:translateY(14px);filter:blur(3px);transition:opacity 600ms cubic-bezier(0.22,1,0.36,1),transform 600ms cubic-bezier(0.22,1,0.36,1),filter 600ms cubic-bezier(0.22,1,0.36,1);transition-delay:calc(var(--i,0) * 60ms)}
+.js .rv.in{opacity:1;transform:none;filter:none}
+@media(prefers-reduced-motion:reduce){.js .rv{transition:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <noscript><div><img src="https://mc.yandex.ru/watch/112303010" style="position:absolute;left:-9999px" alt=""></div></noscript>
@@ -292,6 +299,16 @@ ym(112303010,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webv
       track('video_start',{video_index:index+1,video_url:video.currentSrc||''});
     });
   });
+})();
+</script>
+<script>
+(function(){
+var sel=['.about-text p','.scene-text p','.request-group','.step','.audience-row','.outcome-copy > *','.review-card','.price-item','.qa details','.final .wrap > *'];
+var items=[];
+sel.forEach(function(q){[].slice.call(document.querySelectorAll(q)).forEach(function(n,i){n.classList.add('rv');n.style.setProperty('--i',String(i%4));items.push(n);});});
+if(!('IntersectionObserver' in window)){items.forEach(function(n){n.classList.add('in');});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+items.forEach(function(n){io.observe(n);});
 })();
 </script>
 </body></html>
