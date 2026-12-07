@@ -203,6 +203,7 @@
         kanji.style.opacity = String(c);
       }
       setCell(cell);
+      if (t >= tCore) marks[35].setAttribute('opacity', ((1 - easeOut(range(t, tCore, tEnd))) * 0.3).toFixed(3));
       var step = 0;
       for (var i = 0; i < STEP_AT.length; i++) if (t >= STEP_AT[i]) step = i;
       if (step !== curStep) { curStep = step; showStep(step); }
