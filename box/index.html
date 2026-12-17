@@ -300,6 +300,19 @@ p:last-child{margin-bottom:0}
   color:var(--amber);font-weight:600;margin-bottom:26px;
 }
 .hero h1{margin-bottom:26px}
+.m-quick{display:none}
+@media(max-width:760px){
+  .hero{display:flex;flex-direction:column}
+  header.hero .hero-photo{order:-1;padding:16px 16px 0}
+  header.hero .hero-photo img{max-width:none;width:100%;max-height:46vh;object-fit:cover}
+  header.hero .hero-text{padding:20px 20px 48px}
+  .hero-text .eyebrow{margin-bottom:8px}
+  .hero h1{margin-bottom:14px}
+  .m-quick{display:block;margin:0 0 30px}
+  .m-price{font-size:30px;color:var(--amber);font-weight:600;margin-bottom:14px;line-height:1.2}
+  .m-price span{display:block;font-size:15px;color:var(--cream-dim);font-weight:400;margin-top:4px}
+  .m-quick .btn{width:100%;justify-content:center}
+}
 .hero h1 em{font-style:normal;color:var(--amber)}
 .hero .sub{font-size:20px;color:var(--cream-dim);margin-bottom:38px;max-width:44ch}
 
@@ -615,6 +628,10 @@ body section h2,body section h3,body .support-result h3,body #game-process h2,bo
   <div class="hero-text">
     <div class="eyebrow">Настольная трансформационная игра · для очных встреч</div>
     <h1>Прикосновение <em>Рэйки</em></h1>
+    <div class="m-quick">
+      <div class="m-price">85 000 ₽ <span>платится один раз, обучение ведущего входит</span></div>
+      <a class="btn" href="https://wa.me/905368726735" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.8 4.9-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-2.9-1.3-4.8-4.3-5-4.5-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.5s.8 2 .9 2.1c.1.2.1.3 0 .5s-.2.4-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.1.4.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.5z"/></svg> Заказать в WhatsApp</a>
+    </div>
 
     <p id="master-offer" class="lead" style="margin-bottom:38px">«Прикосновение Рэйки» — профессиональный игровой инструмент для Мастеров Рэйки традиционных направлений, которые хотят проводить структурированные индивидуальные и групповые встречи. Вы получаете поле или онлайн-программу, карты и практики, обучение проведению и супервизию первой игры, чтобы самостоятельно вести участников, опираясь на свою базовую подготовку и опыт в Рэйки.</p>
 
